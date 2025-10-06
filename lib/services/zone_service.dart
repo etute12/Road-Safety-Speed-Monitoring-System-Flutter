@@ -4,7 +4,7 @@ import 'dart:convert';
 import 'package:road_safety_monitor/models/special_zone.dart';
 
 class ZoneService {
-  static const String _apiKey = 'AIzaSyAKssTi-4yuaQ4Yef0OfA7mLHWJgXwVGFU'; // Replace with your API key
+  static const String _apiKey = ''; // Replace with your API key
   
   Future<SpecialZone?> getSpecialZone(Position position) async {
     try {
